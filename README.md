@@ -26,7 +26,7 @@
 
 - 做多表字段清洗、去重、缺失值统计和标签口径核对。
 - 明确“词串/备注重合”不是模型召回率。
-- 使用规则特征、文本统计和 LightGBM 基线做对照实验。
+- 使用规则特征、文本统计和轻量 ML 基线做对照实验。
 - 参与多人标注口径对齐、抽样复核和一致性统计。
 
 以上为团队协作中的算法与数据分析工作，不等同于独立负责完整线上系统。
@@ -51,6 +51,7 @@ Python、SQL、pandas、NumPy、scikit-learn、LightGBM、PyTorch、Transformers
 ## 公开项目
 
 - [llm-evaluation-audit-kit](https://github.com/platformcxc/llm-evaluation-audit-kit)：合成数据上的分类指标、分语言评估、跨 split 泄漏审计和 Markdown 报告工具。
+- [tabular-risk-ml-baselines](https://github.com/platformcxc/tabular-risk-ml-baselines)：合成风控表的数据质检、词表重合口径、规则基线与轻量 ML 对照。
 
 ## English Summary
 
